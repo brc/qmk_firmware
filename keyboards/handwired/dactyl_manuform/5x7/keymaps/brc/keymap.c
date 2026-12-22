@@ -77,6 +77,7 @@ enum custom_keycodes {
     /* Emacs
      */
     EM_EVAL,  // (eval-expression)
+    EM_MGST,  // (magit-status)
     EM_SNDP,  // (brc/sh-send-paragraph)
     /* See more Spacemacs keys immediately below (Tapdance configs) */
 
@@ -331,7 +332,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
         // right hand
         TM_SYNC,  _______,  TM_SWPD,  _______,  TM_EQLP,  _______,  _______,
-        _______,  TM_FNDW,  _______,  TM_NEWW,  TM_RENB,  TM_RGHT,  TM_ZOOM,
+        _______,  TM_FNDW,  EM_MGST,  TM_NEWW,  TM_RENB,  TM_RGHT,  TM_ZOOM,
         _______,  TM_DELB,  TM_LEFT,  TM_ALTP,  TM_NXTW,  _______,  TM_SPLV,
                   TM_SELB,  TM_MARK,  TM_SELW,  TM_PUTB,  TM_UNDO,  _______,
                                       _______,  _______,  _______,  _______,
@@ -784,6 +785,11 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     case EM_EVAL:
         if (record->event.pressed)
             SEND_STRING(SS_LALT(SS_LSFT(SS_TAP(X_SCLN))));  // M-:
+        break;
+
+    case EM_MGST:
+        if (record->event.pressed)
+            SEND_STRING(TMUX_PREFIX SS_TAP(X_G)); // M-t g
         break;
 
     case EM_SNDP:
