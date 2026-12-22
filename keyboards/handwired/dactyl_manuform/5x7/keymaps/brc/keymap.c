@@ -143,7 +143,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         XXXXXXX,  KC_F,     KC_G,     KC_C,     KC_R,     KC_L,     KC_PLUS,
         KC_ENT,   KC_D,     KC_H,     KC_T,     KC_N,     KC_S,     KC_MINS,
                   KC_B,     KC_M,     KC_W,     KC_V,     KC_Z,     OSL(_X11),
-                                      KC_DQUO,  KC_SCLN,  KC_PGDN,  KC_PGUP,
+                                      KC_DQUO,  KC_SCLN,  KC_HOME,  KC_END,
 
         // Right thumb positional arguments:
         //     top to bottom
@@ -198,7 +198,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [_MISC] = LAYOUT_5x7(
         // left hand
         _______,  _______,  _______,  _______,  KC_CIRC,  _______,  _______,
-        _______,  KC_BSLS,  _______,  KC_HOME,  KC_END,   _______,  _______,
+        _______,  KC_BSLS,  _______,  KC_PGDN,  KC_PGUP,   _______,  _______,
         _______,  _______,  KC_HASH,  KC_LEFT,  KC_RGHT,  KC_TAB,   _______,
         _______,  _______,  KC_COLN,  KC_DOWN,  KC_UP,    _______,
         //  brightness
