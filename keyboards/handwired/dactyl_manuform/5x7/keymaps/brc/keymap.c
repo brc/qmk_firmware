@@ -133,10 +133,10 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         //     left to right
         LT(_NUM, KC_ESC),  // numpad
         LCTL_T(KC_SPACE),  // control
-        SHFT_INS,  // insert
+        SHFT_INS,          // insert
         LSFT_T(KC_SPACE),  // shift
-        OSL(_TMUX),  // tmux
-        LCMD_T(KC_TAB),  // meta
+        OSL(_TMUX),        // tmux
+        LCMD_T(KC_TAB),    // meta
 
 
         // right hand
@@ -144,7 +144,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         XXXXXXX,  KC_F,     KC_G,     KC_C,     KC_R,     KC_L,     KC_PLUS,
         KC_ENT,   KC_D,     KC_H,     KC_T,     KC_N,     KC_S,     KC_MINS,
                   KC_B,     KC_M,     KC_W,     KC_V,     KC_Z,     OSL(_X11),
-                                      KC_DQUO,  KC_SCLN,  KC_HOME,  KC_END,
+                                      KC_DQUO,  KC_SCLN,  KC_SYRQ,  KC_RALT,
 
         // Right thumb positional arguments:
         //     top to bottom
@@ -152,9 +152,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         RCTL_T(KC_SPACE),   // control
         LT(_MISC, KC_ESC),  // misc
         RSFT_T(KC_SPACE),   // shift
-        KC_UNDS,  // _
-        RCMD_T(KC_TAB),  // meta
-        OSL(_TMUX)  // tmux
+        KC_UNDS,            // _
+        RCMD_T(KC_TAB),     // meta
+        OSL(_TMUX)          // tmux
     ),
 
 
@@ -178,29 +178,30 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 
         // right hand
-        _______,  _______,  KC_NLCK,  TD(EM_SEND),  EM_SNDP,  _______,  TD(EM_MAGT),
-        _______,  _______,  KC_P7,    KC_P8,        KC_P9,    _______,  _______,
-        _______,  KC_DEL,   KC_P4,    KC_P5,        KC_P6,    _______,  _______,
-                  _______,  KC_P1,    KC_P2,        KC_P3,    _______,  _______,
-                                      KC_TILD,      KC_PDOT,  _______,  _______,
+        _______,  _______,  KC_CIRC, TD(EM_SEND),  EM_SNDP,  _______,  TD(EM_MAGT),
+        _______,  _______,  KC_7,    KC_8,         KC_9,     _______,  _______,
+        _______,  KC_DEL,   KC_4,    KC_5,         KC_6,     _______,  _______,
+                  _______,  KC_1,    KC_2,         KC_3,     _______,  _______,
+                                     KC_TILD,      _______,  _______,  _______,
+
 
         // Right thumb positional arguments:
         //     top to bottom
         //     right to left
-        KC_TILD,  // control
-        KC_P0,    // misc
+        KC_0,     // control
+        KC_0,     // misc
         _______,  // shift
         _______,  // _
         _______,  // meta
-        KC_P0     // tmux
+        _______   // tmux
     ),
 
 
     [_MISC] = LAYOUT_5x7(
         // left hand
-        _______,  _______,  _______,  _______,  KC_CIRC,  _______,  _______,
-        _______,  KC_BSLS,  _______,  KC_PGDN,  KC_PGUP,   _______,  _______,
-        _______,  _______,  KC_HASH,  KC_LEFT,  KC_RGHT,  KC_TAB,   _______,
+        _______,  _______,  _______,  KC_HOME,  KC_END,   _______,  _______,
+        _______,  KC_BSLS,  _______,  KC_PGDN,  KC_PGUP,  _______,  _______,
+        _______,  _______,  _______,  KC_LEFT,  KC_RGHT,  KC_TAB,   _______,
         _______,  _______,  KC_COLN,  KC_DOWN,  KC_UP,    _______,
         //  brightness
         KC_BRID,  KC_BRIU,  EM_EVAL,  KC_AMPR,
